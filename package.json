@@ -8,9 +8,17 @@
     "start": "next start"
   },
   "dependencies": {
+    "appwrite": "^21.3.0",
+    "luxon": "^3.7.2",
+    "next": "16.0.0",
+    "node-appwrite": "^20.2.1",
     "react": "19.2.0",
+    "react-clock": "^6.0.0",
     "react-dom": "19.2.0",
-    "next": "16.0.0"
+    "react-hot-toast": "^2.6.0",
+    "react-icons": "^5.5.0",
+    "react-time-picker": "^8.0.2",
+    "react-toastify": "^11.0.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
